@@ -8,13 +8,10 @@
 
 ## Later
 
-- The default branch was renamed `master` → `main` on 2026-12-29. Two places still say
-  `master`, outside this repo's reach:
-  - Render: the static site `haiku-generator` and its Blueprint still track `master`. Switch
-    both to `main` in the Render dashboard, or no push deploys any more. The live page is
-    unaffected until then.
-  - qol-mini: the `qa-pr` skill is rendered with the answer `DEFAULT_BRANCH=master`
-    (`.claude/qol-mini.lock.json`). Re-render it with `main`.
+- The default branch was renamed `master` → `main` on 2026-12-29. Render follows: the static
+  site and its Blueprint both track `main`, and the first push to `main` deployed. One place
+  still says `master`: the `qa-pr` skill, rendered by qol-mini with the answer
+  `DEFAULT_BRANCH=master` (`.claude/qol-mini.lock.json`). Re-render it with `main`.
 - Delete the 4 merged remote branches (owner's action, auto mode refuses it):
   `git push origin --delete chore/modernize feat/ontology fix/lockfile-pnpm-12 fix/render-build-rustup-home`.
 - Tag `v0.1.0`: the page is live behind the hub.
