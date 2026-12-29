@@ -35,7 +35,7 @@ the page shows or does**. That constraint outranks every cleanup.
   version, one commit; its changelog read before the bump.
 - "Done" = `vp run ready` green. Never weaken a gate (lint rule, clippy lint,
   test, golden) to pass: fix the code. Never `git commit --no-verify`.
-- Commit only when asked, on a branch, never on `master` directly. Small
+- Commit only when asked, on a branch, never on `main` directly. Small
   conventional commits (`feat:`, `fix:`, `chore:`, `test:`, `docs:`).
 - Record a new fact or trap the same turn, in the file that owns it (table
   below): short bullets with the command, the error text and the fix.

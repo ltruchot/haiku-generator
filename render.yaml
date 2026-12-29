@@ -6,8 +6,8 @@ services:
   - type: web
     runtime: static
     name: haiku-generator
-    branch: master
-    # Deploy only once .github/workflows/ci.yml (vp run ready) passed on master.
+    branch: main
+    # Deploy only once .github/workflows/ci.yml (vp run ready) passed on main.
     autoDeployTrigger: checksPass
     buildCommand: bash scripts/render-build.sh
     staticPublishPath: ./site

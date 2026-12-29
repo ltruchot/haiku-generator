@@ -2,12 +2,19 @@
 
 ## Where we stopped
 
-- Nothing in progress. `master` at `1986c2d` (PR #17), deployed on Render and
+- Nothing in progress. `main` at `1986c2d` (PR #17), deployed on Render and
   live; https://developers.gods.academy/loic-truchot/projects/haiku-generator/
   serves it through the hub.
 
 ## Later
 
+- The default branch was renamed `master` → `main` on 2026-12-29. Two places still say
+  `master`, outside this repo's reach:
+  - Render: the static site `haiku-generator` and its Blueprint still track `master`. Switch
+    both to `main` in the Render dashboard, or no push deploys any more. The live page is
+    unaffected until then.
+  - qol-mini: the `qa-pr` skill is rendered with the answer `DEFAULT_BRANCH=master`
+    (`.claude/qol-mini.lock.json`). Re-render it with `main`.
 - Delete the 4 merged remote branches (owner's action, auto mode refuses it):
   `git push origin --delete chore/modernize feat/ontology fix/lockfile-pnpm-12 fix/render-build-rustup-home`.
 - Tag `v0.1.0`: the page is live behind the hub.

@@ -8,7 +8,7 @@ paths: "render.yaml, scripts/render-build.sh, .github/workflows/**, docs/hub-pat
 
 ## The chain
 
-1. A push to `master` runs `.github/workflows/ci.yml` (`vp run ready`).
+1. A push to `main` runs `.github/workflows/ci.yml` (`vp run ready`).
 2. Render deploys the static site `haiku-generator` when that check is green
    (`autoDeployTrigger: checksPass`): `bash scripts/render-build.sh`, publish
    `./site`.

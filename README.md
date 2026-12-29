@@ -49,7 +49,7 @@ diff, then `UPDATE_GOLDEN=1 mise exec -- cargo test` rewrites them.
 ## Deploy
 
 Render builds the static site from `render.yaml` once CI is green on
-`master`. The public address is a rewrite in another repo: see
+`main`. The public address is a rewrite in another repo: see
 `docs/hub-patch/README.md`.
 
 ## License

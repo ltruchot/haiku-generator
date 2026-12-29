@@ -5,7 +5,7 @@ The domain belongs to the hub (`Gods-Academy/developers-hub`), which rewrites
 site. Two things happen outside this repo, in this order:
 
 1. **Render**: create the static site from `render.yaml` (Blueprint, repo
-   `ltruchot/haiku-generator`, branch `master`). No custom domain. Note its
+   `ltruchot/haiku-generator`, branch `main`). No custom domain. Note its
    public host, `<name>.onrender.com`: Render may add a suffix to the name.
 2. **Hub**: in a clone of `developers-hub`, `git apply -p1 developers-hub.diff`,
    replace `haiku-generator.onrender.com` by the host of step 1 if it differs

@@ -1,10 +1,10 @@
-# The full gate on every push and pull request. Render deploys master only
+# The full gate on every push and pull request. Render deploys main only
 # after this check passes (render.yaml: autoDeployTrigger: checksPass).
 name: ci
 
 on:
   push:
-    branches: [master]
+    branches: [main]
   pull_request:
 
 permissions:
