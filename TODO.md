@@ -12,8 +12,6 @@
   site and its Blueprint both track `main`, and the first push to `main` deployed. One place
   still says `master`: the `qa-pr` skill, rendered by qol-mini with the answer
   `DEFAULT_BRANCH=master` (`.claude/qol-mini.lock.json`). Re-render it with `main`.
-- Delete the 4 merged remote branches (owner's action, auto mode refuses it):
-  `git push origin --delete chore/modernize feat/ontology fix/lockfile-pnpm-12 fix/render-build-rustup-home`.
 - Tag `v0.1.0`: the page is live behind the hub.
 - Words that can never be drawn, as "raie" could not: "bigarré" (id of
   "hâlé") and "doux" (id of "paisible"); `AdjId::Grand` and
