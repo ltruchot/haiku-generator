@@ -42,7 +42,9 @@ the page shows or does**. That constraint outranks every cleanup.
 
 ## Where the detail lives
 
-Load the skill before the work, and record what you learn in it.
+Load the skill before the work, and record what you learn in it. The
+Skill tool says `Unknown skill` until a file of its `paths:` is touched:
+read `.agents/skills/<name>/SKILL.md` instead.
 
 | Work                                                            | Skill                               |
 | --------------------------------------------------------------- | ----------------------------------- |
@@ -110,7 +112,5 @@ specific to this repo goes in a local skill beside them.
   pattern. Kill by PID.
 - Port 4060 is taken on this machine by the editor's port forwarding; the
   dev server uses 4062, the preview 4063.
-- `vp` uses the pnpm of the machine (10.x from the global mise config), not
-  the `devEngines` one: the lockfile is written by pnpm 10.
 - `vp --help` after a subcommand of `vp dlx <pkg>` is taken by `vp`, not by
   the package.

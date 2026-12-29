@@ -47,8 +47,69 @@
         "op": "mv",
         "path": "CLAUDE.md",
         "to": "AGENTS.md"
+      },
+      {
+        "from": "claude",
+        "op": "share",
+        "path": ".claude/skills/changelog-upgrade",
+        "to": ".agents/skills/changelog-upgrade"
+      },
+      {
+        "from": "claude",
+        "op": "share",
+        "path": ".claude/skills/characterization-tests",
+        "to": ".agents/skills/characterization-tests"
+      },
+      {
+        "from": "claude",
+        "op": "share",
+        "path": ".claude/skills/css-modern",
+        "to": ".agents/skills/css-modern"
+      },
+      {
+        "from": "claude",
+        "op": "share",
+        "path": ".claude/skills/haiku-grammar-data",
+        "to": ".agents/skills/haiku-grammar-data"
+      },
+      {
+        "from": "claude",
+        "op": "share",
+        "path": ".claude/skills/mise-toolchain",
+        "to": ".agents/skills/mise-toolchain"
+      },
+      {
+        "from": "claude",
+        "op": "share",
+        "path": ".claude/skills/npm-vulnerability-check",
+        "to": ".agents/skills/npm-vulnerability-check"
+      },
+      {
+        "from": "claude",
+        "op": "share",
+        "path": ".claude/skills/qa-pr",
+        "to": ".agents/skills/qa-pr"
+      },
+      {
+        "from": "claude",
+        "op": "share",
+        "path": ".claude/skills/render-subpath-deploy",
+        "to": ".agents/skills/render-subpath-deploy"
+      },
+      {
+        "from": "claude",
+        "op": "share",
+        "path": ".claude/skills/rust-wasm-build",
+        "to": ".agents/skills/rust-wasm-build"
+      },
+      {
+        "from": "claude",
+        "op": "share",
+        "path": ".claude/skills/vp",
+        "to": ".agents/skills/vp"
       }
     ],
+    "references": false,
     "rules": "pure",
     "version": 1
   },
@@ -71,10 +132,10 @@
         "references/utilities.md": "4e8e233a629cc9d24863ff8fc6ebdfc51f257f09c69aea0b38c693c2ab55c071"
       },
       "path": ".claude/skills/css-modern",
-      "ref": "0.6.3",
+      "ref": "0.10.0",
       "renderedHash": "d69d18fb5fbc07001fed3b618bcce39ccc3fc2e8add826529dbb10d8c7ae998e",
       "secrets": [],
-      "sha": "local:14c55c3d8072c12494b2139f1f67e99cf2c34bd12c2a4f5567e6f10b2e6544df",
+      "sha": "local:54e3376c0daca601d3cc7236fdd7071802ad6a9b7840b982e5a970993bb6cae8",
       "skillPath": "skills/css-modern",
       "source": "qol-mini",
       "sourceType": "local",
@@ -83,18 +144,18 @@
     "npm-vulnerability-check": {
       "answers": {},
       "files": {
-        "SKILL.md": "90ab6b2cca0ec4c71ea5cb4252ec713c7ea8ac0c17f4e31cd8fb2c6972a26607",
+        "SKILL.md": "3dea11dec173a815605c1f0193b190a4159040a7e1a32e7337483de45341a2d3",
         "references/supply-chain.md": "e42c31e0b91b3dd1629193dfe501e007188354388cf453e277e44548a468167e"
       },
       "path": ".claude/skills/npm-vulnerability-check",
-      "ref": "0.2.1",
-      "renderedHash": "79537ac0b79c7c4d7cc03a4b41012628dd022955130fbfd7ada7d6c16eb78c85",
+      "ref": "0.10.0",
+      "renderedHash": "d00855abd435c47d4cc565484f626e73c760805c38991bb34bb2fcfa2a839b26",
       "secrets": [],
-      "sha": "local:4be092530201b57d0ee217ae5c3a7a66fb8797d34e489052263e210f157e13ea",
+      "sha": "local:54e3376c0daca601d3cc7236fdd7071802ad6a9b7840b982e5a970993bb6cae8",
       "skillPath": "skills/npm-vulnerability-check",
       "source": "qol-mini",
       "sourceType": "local",
-      "templateHash": "20a64c393a98dcca737f88c24043fd4a7b1b8152cc48e919e3804bc2d89d0226"
+      "templateHash": "e8ff7bf8671afe65c4add55b727b11a18e1b2042caf1b0e14695c58b824ec562"
     },
     "qa-pr": {
       "answers": {
@@ -103,18 +164,18 @@
         "PROD_URL": "https://developers.gods.academy/loic-truchot/projects/haiku-generator/"
       },
       "files": {
-        "SKILL.md": "c32e0aabe98a5db87b892c7a8e6870a36741f38cb07e7da12814424edcda7e87",
+        "SKILL.md": "b0a6331e39d9ca9026dbf26dafe6f2860292c6b62a38f5e42badc5c2a1921474",
         "references/checklist.md": "68ecdc59d66ed5dde346e5fa9b094536976ebac3fa452bbe92930b149ef64b9e"
       },
       "path": ".claude/skills/qa-pr",
-      "ref": "0.2.1",
-      "renderedHash": "1eefe7d11c36d4227204ec4473121c8af5fc1a0f5646bca5fab84f61fa2be96a",
+      "ref": "0.10.0",
+      "renderedHash": "dca5f8ed76e9c587cd8c8f41e12aca233d28b4aaff220a4610ca719c1a486419",
       "secrets": [],
-      "sha": "local:4be092530201b57d0ee217ae5c3a7a66fb8797d34e489052263e210f157e13ea",
+      "sha": "local:54e3376c0daca601d3cc7236fdd7071802ad6a9b7840b982e5a970993bb6cae8",
       "skillPath": "skills/qa-pr",
       "source": "qol-mini",
       "sourceType": "local",
-      "templateHash": "203f844b96aff8d53980d9fc83ece653f75ba41006b5e0876bdd1da1b2397d4e"
+      "templateHash": "0133fc0eabe1a3dc73389e09920e924c9188d002ca372d324bdb932150145b87"
     },
     "vp": {
       "answers": {
@@ -127,10 +188,10 @@
         "references/traps.md": "8072888bb81417ba208ff00ca6b44fa6d620bfd43fd3512f722ae561810a696b"
       },
       "path": ".claude/skills/vp",
-      "ref": "0.6.2",
+      "ref": "0.10.0",
       "renderedHash": "0694667004fd7cc17e303d55022ae9168cbc3ad9c49bbe38e9c32a4d083a9845",
       "secrets": [],
-      "sha": "local:de545f94f5f6d1311b9062f755d0a49245ee919ed48081a54aecbab2d3188a1c",
+      "sha": "local:54e3376c0daca601d3cc7236fdd7071802ad6a9b7840b982e5a970993bb6cae8",
       "skillPath": "skills/vp",
       "source": "qol-mini",
       "sourceType": "local",
